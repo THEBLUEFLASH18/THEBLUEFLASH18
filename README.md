@@ -1,49 +1,28 @@
-<div align="center">
-  <img src="assets/blue-matrix.gif" width="100%" />
-  <br>
-  <h1>⚡ SYSTEM ONLINE: MARCOS GALDAMEZ ⚡</h1>
-  <h3>[ Information Science Operative | Code Architect | Research Unit ]</h3>
-</div>
+# Marcos Galdamez Cruz
 
-<p align="center">
-  <samp>
-    > LOCATION: Tampa, FL<br>
-    > AFFILIATION: USF<br>
-    > MISSION: Information Behavior, Database Security, HCI<br>
-    > STATUS: Active
-  </samp>
-</p>
+I'm a full-stack developer interested in forward deployed engineering. I build AI tools and workflow automation with TypeScript, Python and Swift. My projects explore how people can check a result, recover from a failed request or decide when to ask for a second opinion.
 
-<div align="center">
-  <a href="https://marcosgaldamezcruz.com">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0078ff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="mailto:marcosgaldamez14@icloud.com">
-    <img src="https://img.shields.io/badge/EMAIL-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://www.linkedin.com/in/marcosgaldamez">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</div>
+[Portfolio](https://marcosgaldamezcruz.com) · [LinkedIn](https://www.linkedin.com/in/marcos-galdamez-89127b1ba/) · [Email](mailto:marcosgaldamez14@icloud.com)
 
-## 🧬 LOADED MODULES (Languages & Tools)
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL">
-</div>
+## Is it safe to retry a stock update?
 
-## 💾 DEPLOYED SYSTEMS (Projects)
-<div align="center">
-  <img src="assets/achievements-matrix.gif" width="100%" alt="Achievements Matrix">
-</div>
+In [Beautiful Storage](https://github.com/THEBLUEFLASH18/beautiful-storage-demo), a stockroom operator takes two mailers from a bin. When the confirmation never arrives, the operator retries the same request. The ledger recognizes the request ID, so the second attempt leaves the balance at six. That balance feeds the next reorder recommendation.
 
-## 📊 SYSTEM DIAGNOSTICS (Stats)
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=THEBLUEFLASH18&show_icons=true&theme=tokyonight" alt="GitHub Stats"><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=THEBLUEFLASH18&layout=compact&theme=tokyonight" alt="Top Languages"><br>
-  <img src="https://streak-stats.demolab.com?user=THEBLUEFLASH18&theme=tokyonight" alt="GitHub Streak">
-</p>
+[![Eight mailers become six after one withdrawal. A retry leaves six in stock, with a suggested order of 36 units.](https://raw.githubusercontent.com/THEBLUEFLASH18/beautiful-storage-demo/main/docs/walkthrough.png)](https://github.com/THEBLUEFLASH18/beautiful-storage-demo)
+
+[Try the workflow](https://github.com/THEBLUEFLASH18/beautiful-storage-demo#walk-through-a-lost-confirmation) · [Inspect the stock rules](https://github.com/THEBLUEFLASH18/beautiful-storage-demo/blob/main/stock.mjs) · [Read the tests](https://github.com/THEBLUEFLASH18/beautiful-storage-demo/blob/main/stock.test.mjs)
+
+## AI coaching on macOS
+
+[**Spotter**](https://github.com/THEBLUEFLASH18/Spotter) turns a coding goal into a sequence of steps alongside the editor. The early build includes sample steps, a choice of AI providers and opt-in screen context. [View releases](https://github.com/THEBLUEFLASH18/Spotter/releases/latest)
+
+## More projects to explore
+
+| Project | What to try |
+| --- | --- |
+| [Mesura](https://github.com/THEBLUEFLASH18/mesura-chart-demo) | Compare size charts in inches and centimeters. Make two sizes tie and see when the tool asks for human review. |
+| [Counterform](https://github.com/THEBLUEFLASH18/counterform-demo) | Switch a soccer team from 4-4-2 to 4-2-3-1. Follow player 10 into midfield, then try assigning the same role twice. |
+| [Methodology](https://github.com/THEBLUEFLASH18/methodology-demo) | Compare two JavaScript functions that pass the same ten checks. Watch the estimated work grow as the number of event IDs doubles. |
+| [SQL Mastery](https://github.com/THEBLUEFLASH18/sql-mastery-demo) | Fix a parcel report in SQLite. Check why a query with correct totals can still put the wrong hub first. |
+
+The five workflow demos run locally with sample data. Each includes a visual walkthrough, automated tests and a description of its limits.
